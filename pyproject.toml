@@ -43,7 +43,7 @@ testing = [
 docs = [
 	# upstream
 	"sphinx >= 3.5",
-	"jaraco.packaging >= 9.3",
+	"jaraco.packaging >= 10.4.0",
 	"rst.linker >= 1.9",
 	"furo",
 	"sphinx-lint",
